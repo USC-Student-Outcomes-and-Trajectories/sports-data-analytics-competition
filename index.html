@@ -221,7 +221,7 @@ footer.base a { color: #fff; }
       <p class="name">USC Sports Data Analytics Competition</p>
       <p class="lede">Build and present a live dashboard using real in-game NBA data to a panel of analytics professionals.</p>
       <div class="actions">
-        <a class="btn btn-gold" id="primary-cta" href="#contact">Submit your expression of interest</a>
+        <a class="btn btn-gold" id="primary-cta" href="#contact">Program directors: Submit expression of interest</a>
         <a class="btn btn-ghost" href="#how">How it works</a>
       </div>
       <p class="next" id="next-up" aria-live="polite"></p>
@@ -354,10 +354,10 @@ footer.base a { color: #fff; }
     <div class="wrap">
       <div>
         <h2 id="cta-title">Submit your expression of interest</h2>
-        <p>Schools: submit your expression of interest by January 13, 2027.</p>
+        <p>Program directors: submit your school's expression of interest by January 13, 2027.</p>
         <p class="mail">Questions? Email the organizers: <a href="mailto:SportsAnalyticsCaseComp@marshall.usc.edu"><code>SportsAnalyticsCaseComp@marshall.usc.edu</code></a> <button type="button" id="copy-mail">Copy</button></p>
       </div>
-      <a class="btn btn-red" id="cta-form" href="#contact">Register interest</a>
+      <a class="btn btn-red" id="cta-form" href="#contact">Program directors: Register interest</a>
     </div>
   </section>
 </main>
@@ -422,7 +422,7 @@ function renderStrip() {
     const kind = m.strip[1];
     if (kind === "form") {
       sub.append(at(d, PT, "PT"), document.createElement("br"));
-      const a = el("a", null, "Register here");
+      const a = el("a", null, "Program directors: Register");
       a.href = CONFIG.interestFormUrl || "#contact";
       if (CONFIG.interestFormUrl) { a.target = "_blank"; a.rel = "noopener"; }
       sub.append(a);
